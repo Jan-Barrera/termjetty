@@ -1,0 +1,23 @@
+{
+  "$schema": "https://wails.io/schemas/config.v3.json",
+  "name": "TermJetty",
+  "outputfilename": "TermJetty",
+  "frontend": {
+    "dir": "./frontend",
+    "install": "npm install",
+    "build": "npm run build",
+    "dev": "npm run dev",
+    "devServerUrl": "http://127.0.0.1:9245"
+  },
+  "author": {
+    "name": "Jan-Barrera",
+    "email": "jan.j.barrera@gmail.com"
+  },
+  "info": {
+    "companyName": "TermJetty",
+    "productName": "TermJetty",
+    "productVersion": "0.0.1",
+    "copyright": "Copyright 2025",
+    "comments": "SSH Terminal Manager"
+  }
+}

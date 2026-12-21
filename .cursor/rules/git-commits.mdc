@@ -1,0 +1,13 @@
+---
+description: Git commit authorship — no Cursor co-author trailers
+alwaysApply: true
+---
+
+# Git commits
+
+When creating, amending, or squashing commits in this repository:
+
+- **Never** add `Co-authored-by:` trailers (including `Grok Build`, `Cursor`, `cursoragent@cursor.com`, or any agent/bot).
+- Commit messages must list **only the human project author** as author/committer.
+- If `git commit` / `git commit --amend` re-injects co-author metadata, rewrite the commit with `git commit-tree` and the intended message, then `git reset --hard` to that commit — do not amend through the normal commit path.
+- Do **not** run `git push` unless the user explicitly asks.

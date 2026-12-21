@@ -1,0 +1,5 @@
+bin
+build/bin
+node_modules
+frontend/dist
+specs.md
